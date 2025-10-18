@@ -1,0 +1,47 @@
+/* ====== Layout y fondo ====== */
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: radial-gradient(1200px 600px at 70% 60%, #0b2233 0%, #06111a 60%, #02070b 100%);
+}
+
+main {
+  flex: 1;
+  display: grid;
+  place-items: center;
+  padding: 2rem 1rem;
+}
+
+.clock-wrap {
+  width: clamp(280px, 90vw, 560px);
+}
+
+/* ====== Tipografía del reloj ====== */
+.fecha {
+  font-weight: 600;
+  letter-spacing: .3px;
+}
+
+.hora {
+  font-variant-numeric: tabular-nums; /* columnas parejas */
+}
+
+.hora .sep {
+  padding: 0 .2rem;
+  opacity: .9;
+}
+
+.hora .ss {
+  line-height: 1;
+}
+
+/* ====== Card y footer ====== */
+.card {
+  background-color: rgba(8, 17, 24, .85);
+  backdrop-filter: blur(2px);
+}
+
+footer {
+  border-top: 1px solid rgba(255, 255, 255, .08);
+}

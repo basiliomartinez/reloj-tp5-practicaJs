@@ -23,6 +23,58 @@
     <link rel="stylesheet" href="./css/style.css" />
   </head>
   <body>
+    <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom">
+    <div class="container">
+      <a class="navbar-brand" href="#" aria-label="Inicio">
+        <i class="bi bi-alarm-fill fs-3"></i>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navReloj" aria-controls="navReloj" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navReloj">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="btn btn-outline-info" href="#reloj">Ir al reloj</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MAIN -->
+  <main id="reloj" class="d-grid place-items-center py-4">
+    <div class="clock-wrap">
+      <div class="card shadow">
+        <div class="card-body p-0">
+          <!-- Fecha arriba (integrada) -->
+          <div id="fechaTexto" class="px-4 py-3 border-bottom fecha h5 mb-0">—</div>
+          <!-- Hora debajo (integrada) -->
+          <div class="px-4 py-4 d-flex align-items-center justify-content-between">
+            <div class="hora d-flex align-items-baseline">
+              <span id="hh" class="display-3">--</span>
+              <span class="display-6 sep">:</span>
+              <span id="mm" class="display-3">--</span>
+            </div>
+            <div class="text-end">
+              <div id="ampm" class="fw-bold">--</div>
+              <div id="ss" class="ss h5">--</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-center py-3 text-light">
+    <div class="container small">
+      <span>TP5 · DOM — Ejercicio 4 · Reloj</span>
+      <span class="mx-2">•</span>
+      <span id="anioFooter"></span>
+    </div>
+  </footer>
+
     <!-- Bootstrap JS (bundle con Popper) -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="./js/ejercicio4.js"></script>
